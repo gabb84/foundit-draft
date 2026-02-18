@@ -1,0 +1,1274 @@
+/* ================= MENU PAGE CSS ================= */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body {
+    margin:0;
+}
+
+body{
+    background:url("image/menubg.png") no-repeat center center;
+    background-size:cover;
+    height:100vh;
+    overflow:hidden;
+    position:relative;
+    color:white;
+}
+
+
+
+header{
+    position:absolute;
+    top:0;
+    width:100%;
+    padding:20px 30px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    z-index:3;
+}
+
+
+.hamburger{
+    width:28px;
+    cursor:pointer;
+    margin-left:auto;
+}
+
+.hamburger div{
+    height:4px;
+    background:white;
+    margin:5px 0;
+    border-radius:2px;
+}
+
+.sidebar{
+    position:fixed;
+    right:-100%;
+    top:0;
+    width:85%;
+    height:100%;
+    background:#f2f2f2;
+    transition:0.3s ease;
+    z-index:20;
+    overflow-y:auto;
+    padding:0;
+}
+
+.sidebar.active{
+    right:0;
+}
+
+.menu-overlay{
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,0.5);
+    opacity:0;
+    visibility:hidden;
+    transition:0.3s;
+    z-index:15;
+}
+
+.menu-overlay.active{
+    opacity:1;
+    visibility:visible;
+}
+
+.profile-header{
+    background:url("image/menubg.png") no-repeat center center;
+    background-size:cover;
+    padding:25px 20px;
+    color:white;
+    position:relative;
+}
+
+.profile-content{
+    position:relative;
+    z-index:2;
+}
+
+.profile-content a{
+    all: unset;
+    display:block;
+    cursor:pointer;
+}
+
+.profile-pic{
+    width:70px;
+    height:70px;
+    background:#ddd;
+    border-radius:50%;
+    margin-bottom:10px;
+}
+
+.profile-header::after{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,0.5);
+}
+
+.profile-name{
+    font-weight:bold;
+    font-size:16px;
+}
+
+.profile-email{
+    font-size:13px;
+}
+
+.menu-item{
+    display:flex;
+    align-items:center;
+    padding:18px 20px;
+    font-size:16px;
+    color:#555;
+    text-decoration:none;
+    border-bottom:1px solid #ddd;
+}
+
+.menu-item img{
+    width:25px;
+    margin-right:15px;
+}
+
+.menu-item:hover{
+    background:#e6e6e6;
+}
+
+.top-logo{
+    text-align:center;
+    padding-top:140px;
+}
+
+.top-logo img{
+    width:90%;
+    max-width:520px;
+}
+
+.bottom-section{
+    background:white;
+    margin-top:-40px;
+    padding-top:40px;
+    padding-bottom:80px;
+    border-top-left-radius:40px;
+    border-top-right-radius:40px;
+}
+
+.info-image{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.info-image img{
+    width:100%;
+    max-width:500px;
+}
+
+.bottom-text{
+    padding:0 30px;
+    color:#333;
+    line-height:1.6;
+    font-size:15px;
+}
+
+body.menu-page header{
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:80px;
+    z-index:100;
+}
+
+
+body.menu-page .logo{
+    position:absolute;
+    top:-30px;     /* move upward */
+    left:-30px;    /* move left */
+    width:260px;
+
+}
+
+
+body.menu-page .hamburger{
+    position:absolute;
+    top:30px;
+    right:10px;
+    width:28px;
+    cursor:pointer;
+}
+
+
+/* ================= SIGNUP PAGE CSS ================= */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body.signup{
+    background:url("image/bg.png") no-repeat center center;
+    background-size:cover;
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;   /* center horizontally */
+    align-items:flex-start;   /* start from top */
+    padding-top:30px;         /* push down slightly */
+}
+
+
+.wrapper{
+    width:100%;
+    max-width:380px;
+}
+
+body.signup .logo{
+    width:300px;      /* bigger logo */
+    display:block;
+    margin:0 auto 35px;
+}
+
+
+
+.home-page .logo {
+    margin: 0;        
+}
+
+
+.card{
+    background: linear-gradient(to bottom right, #3f6fb5, #2f5fa5);
+    padding:30px;
+    border-radius:20px;
+    color:white;
+}
+
+
+.card h1 {
+    font-size: 28px;
+    margin-bottom: 5px;
+}
+
+.card p {
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+.card p a {
+    color: #dbe9ff;
+    text-decoration: underline;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    border-radius: 6px;
+    border: none;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+.name-row {
+    display: flex;
+    gap: 10px;
+}
+
+.name-row input {
+    flex: 1;
+}
+
+.password-wrapper {
+    position: relative;
+}
+
+.toggle-password {
+    position: absolute;
+    right: 12px;
+    top: 12px;
+    cursor: pointer;
+}
+
+.terms {
+    display: flex;
+    align-items: center;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.terms input {
+    margin-right: 8px;
+}
+
+.terms a {
+    color: #dbe9ff;
+    text-decoration: underline;
+}
+
+.signup-btn {
+    width: 100%;
+    padding: 13px;
+    background-color: #244f82;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.divider {
+    display: flex;
+    align-items: center;
+    margin: 25px 0 15px;
+    font-size: 12px;
+}
+
+.divider::before,
+.divider::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: white;
+}
+
+.divider span {
+    margin: 0 10px;
+}
+
+.social {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.social-btn {
+    flex: 1;
+    padding: 10px;
+    border-radius: 6px;
+    text-align: center;
+    text-decoration: none;
+    font-weight: bold;
+    background: white;
+    color: black;
+}
+
+/* ================= HOME PAGE CSS ================= */
+body.login{
+    background:url("image/bg.png") no-repeat center center;
+    background-size:cover;
+    height:100vh;
+    overflow:hidden;
+    position:relative;
+    color:white;
+    padding-top: 110px;
+}
+
+.overlay{
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,0.5);
+    opacity:0;
+    visibility:hidden;
+    pointer-events:none;   /* 🔥 IMPORTANT */
+    transition:0.3s;
+    z-index:900;
+}
+
+.overlay.active{
+    opacity:1;
+    visibility:visible;
+    pointer-events:auto;   /* only clickable when active */
+}
+
+
+header{
+    position:absolute;
+    top:0;
+    width:100%;
+    padding:20px 0px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    z-index:3;
+}
+
+
+.logo{
+    width:320px;
+}
+
+.hamburger{
+    width:28px;
+    cursor:pointer;
+    margin-right:10px;
+    z-index:4;
+}
+
+.hamburger div{
+    height:4px;
+    background:white;
+    margin:5px 0;
+    border-radius:2px;
+}
+
+.sidebar{
+    position:fixed;
+    right:-100%;
+    top:0;
+    width:85%;
+    height:100%;
+    background:#f2f2f2;
+    transition:0.3s ease;
+    z-index:5;
+    overflow-y:auto;
+}
+
+.sidebar.active{
+    right:0;
+}
+
+.profile-header{
+    background:url("image/menubg.png") no-repeat center center;
+    background-size:cover;
+    padding:25px 20px;
+    color:white;
+    position:relative;
+}
+
+.profile-pic{
+    width:80px;
+    height:80px;
+    border-radius:50%;
+    background:url("image/user.png") center center;
+    background-size:cover;
+    margin-bottom:10px;
+}
+
+.profile-header::after{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,0.5);
+}
+
+.profile-content{
+    position:relative;
+    z-index:2;
+}
+
+.profile-content a{
+    all: unset;
+    display:block;
+    cursor:pointer;
+}
+
+.profile-pic{
+    width:70px;
+    height:70px;
+    background:#ddd;
+    border-radius:50%;
+    margin-bottom:10px;
+}
+
+.profile-name{
+    font-weight:bold;
+    font-size:16px;
+}
+
+.profile-email{
+    font-size:13px;
+}
+
+.bell{
+    position:absolute;
+    right:20px;
+    top:20px;
+    font-size:22px;
+    z-index:2;
+}
+
+.menu-item{
+    display:flex;
+    align-items:center;
+    padding:20px;
+    font-size:18px;
+    color:#555;
+    text-decoration:none;
+    border-bottom:1px solid #ddd;
+}
+
+.menu-item img{
+    width:30px;
+    margin-right:20px;
+}
+
+.menu-item:hover{
+    background:#e6e6e6;
+}
+
+.content{
+    position:relative;
+    z-index:2;
+    height:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero-image{
+    width:100%;
+    max-width:320px;
+    margin-bottom:15px;
+}
+
+/* ================= LOGIN PAGE CSS ================= */
+.container {
+    width: 100%;
+    max-width: 430px;
+    padding: 40px 25px;
+    text-align: center;
+}
+
+.login-form input {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: none;
+    font-size: 15px;
+}
+
+.forgot {
+    display: block;
+    font-size: 12px;
+    text-align: right;
+    margin-bottom: 20px;
+    color: #1f4f82;
+    text-decoration: none;
+}
+
+.login-btn {
+    width: 100%;
+    padding: 14px;
+    background-color: #2d5f94;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.signup {
+    display: flex;
+    align-items: center;
+    margin-top: 50px;
+}
+
+.line {
+    flex: 1;
+    height: 1px;
+    background: #1f4f82;
+}
+
+.signup p {
+    margin: 0 10px;
+    font-size: 12px;
+    color: #1f4f82;
+}
+
+.create {
+    margin-top: 10px;
+    font-size: 13px;
+}
+
+.create a {
+    font-weight: bold;
+    color: black;
+    text-decoration: underline;
+}
+
+/* ================= INFO PAGE CSS ================= */
+
+body.info-page{
+    background:url("image/menubg.png") no-repeat center center;
+    background-size:cover;
+    min-height:100vh;
+    position:relative;
+    color:white;
+}
+
+/* Header positioning */
+body.info-page header{
+    position:absolute;
+    top:0;
+    width:100%;
+    height:80px;
+    z-index:100;
+}
+
+body.info-page .logo{
+    position:absolute;
+    top:60px;
+    left:50%;
+    transform:translateX(-50%);
+    width:260px;
+}
+
+/* Hamburger */
+body.info-page .hamburger{
+    position:absolute;
+    top:25px;
+    left:20px;   /* left side like your screenshot */
+    width:28px;
+    cursor:pointer;
+}
+
+/* White card section */
+body.info-page .bottom-section{
+    position:absolute;
+    bottom:0;
+    width:100%;
+    background:white;
+    border-top-left-radius:40px;
+    border-top-right-radius:40px;
+    padding:40px 25px 60px 25px;
+    color:#333;
+}
+
+/* Info Title */
+body.info-page .info-image img{
+    width:220px;
+    margin:0 auto 20px;
+    display:block;
+}
+
+/* Paragraph text */
+body.info-page .bottom-text{
+    font-size:14px;
+    line-height:1.7;
+    text-align:left;
+}
+
+/* ================= CONTACT PAGE (ISOLATED) ================= */
+
+/* ================= CONTACT PAGE ================= */
+
+.contact-wrapper{
+    background:white;
+    min-height:100vh;
+}
+
+.contact-header{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    padding:20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:white;
+    z-index:1000;
+}
+
+.contact-logo{
+    width:150px;
+}
+
+.contact-hamburger{
+    width:28px;
+    cursor:pointer;
+}
+
+.contact-hamburger div{
+    height:4px;
+    background:#0b3d70;
+    margin:5px 0;
+    border-radius:2px;
+}
+
+.contact-container{
+    margin:120px auto 40px;
+    max-width:500px;
+    width:90%;
+    padding:20px;
+}
+
+.contact-title{
+    text-align:center;
+    color:#0b3d70;
+    margin-bottom:15px;
+    font-size:28px;
+}
+
+.contact-description{
+    text-align:center;
+    font-size:14px;
+    line-height:1.6;
+    margin-bottom:25px;
+    color:#333;
+}
+
+.contact-info-box{
+    border:2px solid #2f6f8f;
+    border-radius:15px;
+    padding:12px;
+    margin-bottom:15px;
+    color:#0b3d70;
+    text-align:center;
+    font-weight:500;
+}
+
+.contact-subtitle{
+    text-align:center;
+    margin:30px 0 15px;
+    color:#0b3d70;
+}
+
+.contact-input,
+.contact-textarea{
+    width:100%;
+    padding:12px;
+    border-radius:6px;
+    border:1px solid #ccc;
+    margin-bottom:15px;
+    font-size:14px;
+}
+
+.contact-textarea{
+    resize:none;
+}
+
+.contact-button{
+    background:#0b3d70;
+    color:white;
+    padding:8px 18px;
+    border:none;
+    border-radius:4px;
+    cursor:pointer;
+    float:right;
+}
+
+.contact-success{
+    color:green;
+    text-align:center;
+    margin-bottom:10px;
+}
+
+.contact-error{
+    color:red;
+    text-align:center;
+    margin-bottom:10px;
+}
+
+/* ================= CLAIM PAGE ================= */
+
+.claim-page-wrapper{
+    background:#f2f2f2;
+    min-height:100vh;
+}
+
+.claim-page-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px;
+}
+
+.claim-page-logo{
+    width:150px;
+}
+
+.claim-page-hamburger{
+    width:28px;
+    cursor:pointer;
+}
+
+.claim-page-hamburger div{
+    height:4px;
+    background:#0b3d70;
+    margin:5px 0;
+    border-radius:2px;
+}
+
+.claim-page-container{
+    padding:20px;
+}
+
+.claim-page-title{
+    text-align:center;
+    color:#0b3d70;
+    margin-bottom:20px;
+}
+
+.claim-page-search-box{
+    background:white;
+    border-radius:30px;
+    padding:12px 20px;
+    margin-bottom:20px;
+    box-shadow:0 2px 6px rgba(0,0,0,0.1);
+}
+
+.claim-page-search-input{
+    width:100%;
+    border:none;
+    outline:none;
+    font-size:14px;
+}
+
+.claim-page-summary{
+    background:white;
+    border-radius:12px;
+    padding:15px;
+    margin-bottom:20px;
+    box-shadow:0 2px 6px rgba(0,0,0,0.1);
+}
+
+.claim-page-summary h3{
+    color:#0b3d70;
+    margin-bottom:10px;
+}
+
+.claim-page-instructions{
+    text-align:center;
+    background:#e9eef3;
+    padding:20px;
+    border-radius:10px;
+    margin-bottom:25px;
+    font-size:14px;
+    line-height:1.6;
+}
+
+.claim-page-instructions strong{
+    color:#0b3d70;
+}
+
+.claim-page-question{
+    margin-bottom:20px;
+}
+
+.claim-page-question label{
+    font-weight:bold;
+    color:#0b3d70;
+    display:block;
+    margin-bottom:5px;
+}
+
+.claim-page-textarea{
+    width:100%;
+    padding:12px;
+    border-radius:8px;
+    border:1px solid #ccc;
+    resize:none;
+    font-size:14px;
+}
+
+.claim-page-submit-btn{
+    width:100%;
+    padding:14px;
+    background:#2d5fdb;
+    color:white;
+    border:none;
+    border-radius:8px;
+    font-size:16px;
+    cursor:pointer;
+    margin-top:10px;
+}
+
+/* =====================================================
+   APPROVED PAGE
+===================================================== */
+
+body.approved-page{
+    background:#f2f2f2;
+}
+
+.approved-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px;
+}
+
+.approved-logo{
+    width:150px;
+}
+
+.approved-hamburger{
+    width:28px;
+    cursor:pointer;
+}
+
+.approved-hamburger div{
+    height:4px;
+    background:#0b3d70;
+    margin:5px 0;
+    border-radius:2px;
+}
+
+.approved-container{
+    padding:40px 25px;
+    text-align:center;
+}
+
+.approved-title{
+    color:#0b3d70;
+    margin-bottom:30px;
+}
+
+.approved-icon{
+    width:35%;
+    max-width:180px;
+}
+
+.approved-big-message{
+    font-size:28px;
+    font-weight:bold;
+    line-height:1.2;
+    margin:20px 0;
+}
+
+.approved-info-text{
+    margin:25px 0;
+    color:#555;
+    font-size:15px;
+    line-height:1.6;
+}
+
+.approved-info-text a{
+    color:#0b3d70;
+    font-weight:bold;
+    text-decoration:underline;
+}
+
+.approved-return-btn{
+    display:inline-block;
+    margin-top:30px;
+    background:#2d5fdb;
+    color:white;
+    padding:12px 25px;
+    border-radius:8px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+/* =====================================================
+   LIST PAGE (MATCHES DESIGN)
+===================================================== */
+
+body.list-page{
+    background:#f2f2f2;
+    min-height:100vh;
+}
+
+/* HEADER */
+body.list-page .list-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px;
+}
+
+body.list-page .list-logo{
+    width:150px;
+}
+
+body.list-page .list-hamburger{
+    width:28px;
+    cursor:pointer;
+}
+
+body.list-page .list-hamburger div{
+    height:4px;
+    background:#0b3d70;
+    margin:5px 0;
+    border-radius:2px;
+}
+
+/* OVERLAY */
+body.list-page .list-overlay{
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,0.5);
+    opacity:0;
+    visibility:hidden;
+    transition:0.3s;
+    z-index:900;
+}
+
+body.list-page .list-overlay.active{
+    opacity:1;
+    visibility:visible;
+}
+
+/* CONTAINER */
+body.list-page .list-container{
+    max-width:500px;
+    margin:20px auto;
+    padding:20px;
+}
+
+body.list-page .list-title{
+    text-align:center;
+    color:#0b3d70;
+    margin-bottom:25px;
+    font-size:26px;
+    padding-top: 100px;
+    padding-bottom: -50px;
+}
+
+/* SECTION TITLE */
+body.list-page .list-section-title{
+    background:#184b7d;
+    color:white;
+    padding:12px 15px;
+    font-weight:bold;
+    margin:25px 0 15px 0;
+}
+
+/* INPUTS */
+body.list-page .list-form input{
+    width:100%;
+    border:none;
+    border-bottom:1px solid #ccc;
+    padding:12px 0;
+    margin-bottom:20px;
+    font-size:14px;
+    background:transparent;
+}
+
+/* UPLOAD */
+body.list-page .upload-label{
+    font-weight:bold;
+    margin-bottom:10px;
+}
+
+body.list-page .upload-box{
+    border:2px dashed #bbb;
+    border-radius:10px;
+    padding:30px 15px;
+    text-align:center;
+    margin-bottom:25px;
+    background:white;
+    color:#555;
+}
+
+body.list-page .browse-link{
+    color:#0b3d70;
+    text-decoration:underline;
+    cursor:pointer;
+}
+
+/* VERIFICATION */
+body.list-page .verification-question{
+    margin-bottom:10px;
+    font-size:14px;
+}
+
+/* BUTTON */
+body.list-page .list-submit-btn{
+    width:100%;
+    padding:14px;
+    background:#184b7d;
+    color:white;
+    border:none;
+    border-radius:8px;
+    font-weight:bold;
+    margin-top:20px;
+    cursor:pointer;
+}
+
+/* =====================================================
+   BROWSE PAGE — FINAL POLISHED VERSION
+===================================================== */
+
+body.browse-page{
+    background:#f5f7fb;
+    margin:0;
+    display:flex;
+    justify-content:center;
+    font-family:Arial, sans-serif;
+}
+
+.browse-wrapper{
+    width:100%;
+    max-width:430px;
+    min-height:100vh;
+    background:#f5f7fb;
+}
+
+/* HEADER */
+.browse-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 20px 10px 20px;
+}
+
+.browse-logo{
+    width:140px;
+}
+
+.browse-hamburger{
+    width:28px;
+    cursor:pointer;
+}
+
+.browse-hamburger div{
+    height:4px;
+    background:#0b3d70;
+    margin:5px 0;
+    border-radius:2px;
+}
+
+/* CONTENT */
+.browse-content{
+    padding:0 20px 40px 20px;
+}
+
+/* TITLE */
+.browse-title{
+    text-align:center;
+    font-size:30px;
+    font-weight:bold;
+    color:#0b3d70;
+    margin:10px 0 20px 0;
+}
+
+/* SEARCH */
+.browse-search{
+    position:relative;
+    margin-bottom:30px;
+}
+
+.browse-search input{
+    width:100%;
+    padding:14px 45px 14px 18px;
+    border-radius:14px;
+    border:2px solid #0b3d70;
+    font-size:14px;
+    background:white;
+}
+
+.search-icon{
+    position:absolute;
+    right:15px;
+    top:50%;
+    transform:translateY(-50%);
+    font-size:18px;
+    color:#0b3d70;
+}
+
+/* CATEGORY HEADER */
+.browse-category-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:15px;
+}
+
+.browse-category-header h2{
+    color:#0b3d70;
+    font-size:22px;
+}
+
+.view-all{
+    font-size:14px;
+    color:#888;
+}
+
+/* CATEGORY GRID */
+.browse-categories{
+    display:grid;
+    grid-template-columns:repeat(4, 1fr);
+    gap:14px;
+    margin-bottom:35px;
+}
+
+.category-box{
+    background:#1f4f82;
+    color:white;
+    text-align:center;
+    padding:18px 6px;
+    border-radius:14px;
+    font-size:11px;
+    font-weight:bold;
+    letter-spacing:1px;
+}
+
+/* LATEST HEADER */
+.latest-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:15px;
+}
+
+.latest-header h2{
+    color:#0b3d70;
+    font-size:22px;
+}
+
+.sort{
+    font-size:14px;
+    color:#888;
+}
+
+/* POST CARD */
+.post-card{
+    display:flex;
+    align-items:center;
+    background:white;
+    padding:14px;
+    border-radius:18px;
+    margin-bottom:18px;
+    box-shadow:0 6px 14px rgba(0,0,0,0.08);
+}
+
+.post-image{
+    width:75px;
+    height:75px;
+    border-radius:14px;
+    margin-right:15px;
+    object-fit:cover;
+}
+
+.post-details{
+    flex:1;
+}
+
+.post-details h3{
+    font-size:16px;
+    font-weight:bold;
+    color:#0b3d70;
+    margin-bottom:4px;
+}
+
+.post-details p{
+    font-size:12px;
+    color:#444;
+    margin-bottom:2px;
+}
+
+.claim-btn{
+    margin-top:8px;
+    padding:6px 14px;
+    background:#1f4f82;
+    color:white;
+    border:none;
+    border-radius:8px;
+    font-size:12px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
